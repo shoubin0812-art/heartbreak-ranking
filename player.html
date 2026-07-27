@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>玩家投票｜失戀排行榜</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><div class="shell topbar-inner"><div class="brand">失戀排行榜</div><a class="btn btn-small btn-light" href="index.html">回首頁</a></div></header>
+<main class="page shell">
+<section id="joinPanel" class="panel">
+<h2>加入投票</h2>
+<div class="form-grid"><div class="field"><label>你的名字</label><input id="playerName" maxlength="20" placeholder="例如：小明"></div><div class="field"><label>房間碼</label><input id="roomCode" maxlength="20" placeholder="例如：LOVE01"></div></div>
+<div class="form-actions"><button id="joinBtn" class="btn btn-pink">加入房間</button></div><div id="joinStatus"></div>
+</section>
+<section id="votePanel" class="hidden"><div class="panel"><span class="room-badge">房間：<span id="roomLabel"></span></span><p><b id="playerLabel"></b>，你可以無限次投票。玩家端不會顯示目前分數。</p><div id="roomState" class="status"></div></div><div id="voteGrid" class="vote-grid"></div><div id="voteStatus"></div></section>
+</main><script type="module" src="player.js"></script></body></html>

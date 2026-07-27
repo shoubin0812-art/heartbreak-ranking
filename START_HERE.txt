@@ -1,0 +1,12 @@
+失戀排行榜｜上線前必做
+
+1. 在 Firebase 建立專案。
+2. Authentication 啟用：Anonymous、Email/Password。
+3. 在 Authentication > Users 新增一個主持人帳號。
+4. Realtime Database 建立資料庫。
+5. 將 Firebase 專案設定貼到 firebase-config.js。
+6. Realtime Database > Rules，貼上 database.rules.json 的全部內容並發布。
+7. 將本資料夾全部檔案上傳到 GitHub Repository。
+8. 使用 Firebase Hosting、Netlify 或 Vercel 部署。
+
+重要：不要把 firebase-config.js 裡的欄位留成「請貼上...」。

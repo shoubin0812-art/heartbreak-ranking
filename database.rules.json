@@ -1,0 +1,32 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$room": {
+        "info": {
+          ".read": "auth != null",
+          ".write": "auth != null && auth.token.email != null"
+        },
+        "scores": {
+          ".read": "auth != null && auth.token.email != null",
+          "$role": {
+            ".write": "auth != null && (!data.exists() || newData.isNumber())"
+          }
+        },
+        "records": {
+          ".read": "auth != null && auth.token.email != null",
+          "$record": {
+            ".write": "auth != null && newData.hasChildren(['player','role','value','createdAt'])"
+          }
+        },
+        "players": {
+          ".read": "auth != null && auth.token.email != null",
+          "$uid": {
+            ".write": "auth != null && auth.uid == $uid"
+          }
+        }
+      }
+    }
+  }
+}
